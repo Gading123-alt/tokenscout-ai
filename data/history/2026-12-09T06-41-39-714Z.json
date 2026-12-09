@@ -1,0 +1,2750 @@
+{
+  "generatedAt": "2026-12-09T06:41:39.714Z",
+  "agent": "TokenScout AI",
+  "sources": {
+    "discovery": "GeckoTerminal (CoinGecko on-chain API) — /networks/solana/new_pools",
+    "listingOracle": "CoinGecko API — /coins/solana/contract/{mint}, /coins/markets",
+    "chainVerification": "Solana JSON-RPC — https://api.mainnet-beta.solana.com",
+    "coingeckoKeyConfigured": false
+  },
+  "stats": {
+    "candidatesFound": 29,
+    "fullyVerified": 12,
+    "strong": 1,
+    "watch": 10,
+    "speculative": 1,
+    "avoid": 17
+  },
+  "tokens": [
+    {
+      "mintAddress": "BYtDQDVdWcFvFAUhTfVf2pNcZ7zbUAzfNrToW4e1Kuwh",
+      "poolAddress": "6UNQjgqypGToPAvZ2ayR8z6UzsQoCT3qAmgtLm1eGv2f",
+      "name": "®️",
+      "symbol": "®️",
+      "imageUrl": null,
+      "dexId": "meteora-damm-v2",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:34:32Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000013519725924268392,
+      "fdvUsd": 12791.50688,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 23464.6773,
+      "volumeUsd": {
+        "h1": 41854.8921656917,
+        "h6": 41854.8921656917,
+        "h24": 41854.8921656917
+      },
+      "priceChangePct": {
+        "h1": 20.542,
+        "h6": 20.542,
+        "h24": 20.542
+      },
+      "txns24h": {
+        "buys": 211,
+        "sells": 124,
+        "buyers": 171,
+        "sellers": 73,
+        "unique_traders": 171
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 13333.33,
+        "activitySampleSize": 100,
+        "activityErrorCount": 1,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/6UNQjgqypGToPAvZ2ayR8z6UzsQoCT3qAmgtLm1eGv2f",
+        "solscan": "https://solscan.io/token/BYtDQDVdWcFvFAUhTfVf2pNcZ7zbUAzfNrToW4e1Kuwh"
+      },
+      "score": {
+        "total": 71.36,
+        "verdict": "STRONG",
+        "components": {
+          "liquidity": 18.21,
+          "momentum": 15.23,
+          "age": 2,
+          "activity": 19.92,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 10,
+          "priceMomentumPts": 5.23,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 13333.33,
+          "activitySuccessRatio": 0.99
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "AxoqTCmrB3CDWCXMZ6pdNu2XiGdDDFEryzWHgVozY55H",
+      "poolAddress": "GpAb6pUjjSav1i9pUmstBL6o3nWFmohaE8GTqLoFTSH5",
+      "name": "1000XMAS",
+      "symbol": "1000XMAS",
+      "imageUrl": null,
+      "dexId": "meteora-dbc",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:35:18Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000023815395648605215,
+      "fdvUsd": 23815.39565,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 22790.8258,
+      "volumeUsd": {
+        "h1": 674.9142622176,
+        "h6": 674.9142622176,
+        "h24": 674.9142622176
+      },
+      "priceChangePct": {
+        "h1": 154.442,
+        "h6": 154.442,
+        "h24": 154.442
+      },
+      "txns24h": {
+        "buys": 10,
+        "sells": 5,
+        "buyers": 10,
+        "sellers": 5,
+        "unique_traders": 10
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 4615.38,
+        "activitySampleSize": 100,
+        "activityErrorCount": 2,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/GpAb6pUjjSav1i9pUmstBL6o3nWFmohaE8GTqLoFTSH5",
+        "solscan": "https://solscan.io/token/AxoqTCmrB3CDWCXMZ6pdNu2XiGdDDFEryzWHgVozY55H"
+      },
+      "score": {
+        "total": 65.21,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 18.16,
+          "momentum": 9.21,
+          "age": 2,
+          "activity": 19.84,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 0.3,
+          "priceMomentumPts": 8.91,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 4615.38,
+          "activitySuccessRatio": 0.98
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "7NH9zQ9yVJVad7GWDrUD1x2iApoGqBYVXrW4hufbpump",
+      "poolAddress": "2X5XBDySdmpPLMjXtGiXt1aLaTEGG9y3J7fPxoYa6oSC",
+      "name": "GIGACAT",
+      "symbol": "GIGACAT",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:35:07Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.00004882614503907525,
+      "fdvUsd": 83049.34498,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 31452.8394,
+      "volumeUsd": {
+        "h1": 4954.5838566848,
+        "h6": 4954.5838566848,
+        "h24": 4954.5838566848
+      },
+      "priceChangePct": {
+        "h1": 2370.238,
+        "h6": 2370.238,
+        "h24": 2370.238
+      },
+      "txns24h": {
+        "buys": 226,
+        "sells": 52,
+        "buyers": 15,
+        "sellers": 13,
+        "unique_traders": 15
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 2812.5,
+        "activitySampleSize": 100,
+        "activityErrorCount": 0,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/2X5XBDySdmpPLMjXtGiXt1aLaTEGG9y3J7fPxoYa6oSC",
+        "solscan": "https://solscan.io/token/7NH9zQ9yVJVad7GWDrUD1x2iApoGqBYVXrW4hufbpump"
+      },
+      "score": {
+        "total": 61.32,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 18.74,
+          "momentum": 4.58,
+          "age": 2,
+          "activity": 20,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 1.58,
+          "priceMomentumPts": 3,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 2812.5,
+          "activitySuccessRatio": 1
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "EXTREME_PUMP",
+            "severity": "high",
+            "message": "Price is up more than 300% in 24h — parabolic moves usually retrace violently."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "7C93Mekrt3kKAbGW1AamF22g6WKaEX2a2hvcuMCoKbxB",
+      "poolAddress": "D9RSdUSXzxkgwbfjzfhc9qFWJdafDEmcKHFCqSRwTnEx",
+      "name": "Cupsey",
+      "symbol": "Cupsey",
+      "imageUrl": null,
+      "dexId": "meteora-dbc",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:35:15Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000021498177905791058,
+      "fdvUsd": 21481.4671,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 21018.0346,
+      "volumeUsd": {
+        "h1": 759.4020682546,
+        "h6": 759.4020682546,
+        "h24": 759.4020682546
+      },
+      "priceChangePct": {
+        "h1": 0.037,
+        "h6": 0.037,
+        "h24": 0.037
+      },
+      "txns24h": {
+        "buys": 5,
+        "sells": 3,
+        "buyers": 5,
+        "sellers": 3,
+        "unique_traders": 6
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 1241.38,
+        "activitySampleSize": 10,
+        "activityErrorCount": 0,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/D9RSdUSXzxkgwbfjzfhc9qFWJdafDEmcKHFCqSRwTnEx",
+        "solscan": "https://solscan.io/token/7C93Mekrt3kKAbGW1AamF22g6WKaEX2a2hvcuMCoKbxB"
+      },
+      "score": {
+        "total": 60.37,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 18.01,
+          "momentum": 4.36,
+          "age": 2,
+          "activity": 20,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 0.36,
+          "priceMomentumPts": 4,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 1241.38,
+          "activitySuccessRatio": 1
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "4EWrf8GveGXiWJnXQjnwdf21TD8MWgsVBuVb14Qyvxth",
+      "poolAddress": "3xFieFEpcyupnCsFvK8GXFEkagy9vq3HJaZ76re5GCKU",
+      "name": "vaporwave",
+      "symbol": "vaporwave",
+      "imageUrl": null,
+      "dexId": "meteora-dbc",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:35:21Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000019556205082166087,
+      "fdvUsd": 19556.2050821661,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 17073.5593451759,
+      "volumeUsd": {
+        "h1": 514.6682913601,
+        "h6": 514.6682913601,
+        "h24": 514.6682913601
+      },
+      "priceChangePct": {
+        "h1": 0.468,
+        "h6": 0.468,
+        "h24": 0.468
+      },
+      "txns24h": {
+        "buys": 2,
+        "sells": 1,
+        "buyers": 2,
+        "sellers": 1,
+        "unique_traders": 3
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 2618.18,
+        "activitySampleSize": 16,
+        "activityErrorCount": 0,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/3xFieFEpcyupnCsFvK8GXFEkagy9vq3HJaZ76re5GCKU",
+        "solscan": "https://solscan.io/token/4EWrf8GveGXiWJnXQjnwdf21TD8MWgsVBuVb14Qyvxth"
+      },
+      "score": {
+        "total": 59.96,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 17.63,
+          "momentum": 4.33,
+          "age": 2,
+          "activity": 20,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 0.3,
+          "priceMomentumPts": 4.03,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 2618.18,
+          "activitySuccessRatio": 1
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "CB8R5vnVbGXp1AFn9cs7mNyjFtjG7WSxd7czkA1bSx9x",
+      "poolAddress": "AQ5C9Z87yANmENcfnj9fHLAcLCS41NAbpYsN6jBTU6MP",
+      "name": "®️",
+      "symbol": "®️",
+      "imageUrl": null,
+      "dexId": "pumpswap",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:35:38Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000007859039547366039,
+      "fdvUsd": 0,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 15495.6388495124,
+      "volumeUsd": {
+        "h1": 178.6779718537,
+        "h6": 178.6779718537,
+        "h24": 178.6779718537
+      },
+      "priceChangePct": {
+        "h1": 2.392,
+        "h6": 2.392,
+        "h24": 2.392
+      },
+      "txns24h": {
+        "buys": 3,
+        "sells": 0,
+        "buyers": 3,
+        "sellers": 0,
+        "unique_traders": 3
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 10000,
+        "activitySampleSize": 100,
+        "activityErrorCount": 1,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/AQ5C9Z87yANmENcfnj9fHLAcLCS41NAbpYsN6jBTU6MP",
+        "solscan": "https://solscan.io/token/CB8R5vnVbGXp1AFn9cs7mNyjFtjG7WSxd7czkA1bSx9x"
+      },
+      "score": {
+        "total": 59.64,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 17.46,
+          "momentum": 4.26,
+          "age": 2,
+          "activity": 19.92,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 0.12,
+          "priceMomentumPts": 4.14,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 10000,
+          "activitySuccessRatio": 0.99
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "5qgw7dENW8MhAZoSKg2hspe2As6ezAkZQAGzcohKwHai",
+      "poolAddress": "BphEPsBk7Bz1gCUgYua4Ks7veMj9mtr3oEhxB5JbUwtK",
+      "name": "OPCAT",
+      "symbol": "OPCAT",
+      "imageUrl": null,
+      "dexId": "pumpswap",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:35:32Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000010507653448419477,
+      "fdvUsd": 10507.6534484195,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 20159.1004210511,
+      "volumeUsd": {
+        "h1": 0.3669794441,
+        "h6": 0.3669794441,
+        "h24": 0.3669794441
+      },
+      "priceChangePct": {
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "txns24h": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 9000,
+        "activitySampleSize": 100,
+        "activityErrorCount": 11,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/BphEPsBk7Bz1gCUgYua4Ks7veMj9mtr3oEhxB5JbUwtK",
+        "solscan": "https://solscan.io/token/5qgw7dENW8MhAZoSKg2hspe2As6ezAkZQAGzcohKwHai"
+      },
+      "score": {
+        "total": 59.06,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 17.94,
+          "momentum": 4,
+          "age": 2,
+          "activity": 19.12,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 0,
+          "priceMomentumPts": 4,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 9000,
+          "activitySuccessRatio": 0.89
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "5U78STLhmfZnTWBEntTUtTVV3CAaMYiU7QaVgqbUpump",
+      "poolAddress": "5DYZSZgTA4z3RnZRCoV9Fqzhzh8EFCsAHUZxKNqG831X",
+      "name": "PORKI",
+      "symbol": "PORKI",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:34:43Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000002528837896213252,
+      "fdvUsd": 5057.675792,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1834.2544,
+      "volumeUsd": {
+        "h1": 197.7372447626,
+        "h6": 197.7372447626,
+        "h24": 197.7372447626
+      },
+      "priceChangePct": {
+        "h1": 51.236,
+        "h6": 51.236,
+        "h24": 51.236
+      },
+      "txns24h": {
+        "buys": 33,
+        "sells": 22,
+        "buyers": 8,
+        "sellers": 8,
+        "unique_traders": 8
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 4536,
+        "activitySampleSize": 63,
+        "activityErrorCount": 6,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/5DYZSZgTA4z3RnZRCoV9Fqzhzh8EFCsAHUZxKNqG831X",
+        "solscan": "https://solscan.io/token/5U78STLhmfZnTWBEntTUtTVV3CAaMYiU7QaVgqbUpump"
+      },
+      "score": {
+        "total": 58.99,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 13.6,
+          "momentum": 8.15,
+          "age": 2,
+          "activity": 19.24,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 1.08,
+          "priceMomentumPts": 7.07,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 4536,
+          "activitySuccessRatio": 0.905
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "CXyzYXvupKmciupvAKYvcMuNqvAzRfCnskiR37MFpump",
+      "poolAddress": "45n5wkcx339Ype2qPXGZsQo4nwLt8vQ5VBmZoCBBCeTT",
+      "name": "COON",
+      "symbol": "COON",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:34:41Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000002443078566658982,
+      "fdvUsd": 4886.157134,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1927.4657,
+      "volumeUsd": {
+        "h1": 52.0284837052,
+        "h6": 52.0284837052,
+        "h24": 52.0284837052
+      },
+      "priceChangePct": {
+        "h1": 45.402,
+        "h6": 45.402,
+        "h24": 45.402
+      },
+      "txns24h": {
+        "buys": 4,
+        "sells": 2,
+        "buyers": 3,
+        "sellers": 2,
+        "unique_traders": 3
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 864,
+        "activitySampleSize": 6,
+        "activityErrorCount": 0,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/45n5wkcx339Ype2qPXGZsQo4nwLt8vQ5VBmZoCBBCeTT",
+        "solscan": "https://solscan.io/token/CXyzYXvupKmciupvAKYvcMuNqvAzRfCnskiR37MFpump"
+      },
+      "score": {
+        "total": 58.43,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 13.69,
+          "momentum": 6.99,
+          "age": 2,
+          "activity": 19.75,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 0.27,
+          "priceMomentumPts": 6.72,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 864,
+          "activitySuccessRatio": 1
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "5w8NdT28p22j5vRxRp27shqmgwrxsio1UNDUb2o4pump",
+      "poolAddress": "6c6VzXKNnV1RyG8Fe4Pi6QJx8GCg5b7cTC6NzN6tEYpY",
+      "name": "CHAROC",
+      "symbol": "CHAROC",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:35:04Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000002097245578679434,
+      "fdvUsd": 4194.491158,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1649.2033,
+      "volumeUsd": {
+        "h1": 131.8960803467,
+        "h6": 131.8960803467,
+        "h24": 131.8960803467
+      },
+      "priceChangePct": {
+        "h1": 22.418,
+        "h6": 22.418,
+        "h24": 22.418
+      },
+      "txns24h": {
+        "buys": 3,
+        "sells": 1,
+        "buyers": 3,
+        "sellers": 1,
+        "unique_traders": 3
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 2057.14,
+        "activitySampleSize": 4,
+        "activityErrorCount": 0,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/6c6VzXKNnV1RyG8Fe4Pi6QJx8GCg5b7cTC6NzN6tEYpY",
+        "solscan": "https://solscan.io/token/5w8NdT28p22j5vRxRp27shqmgwrxsio1UNDUb2o4pump"
+      },
+      "score": {
+        "total": 57.55,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 13.41,
+          "momentum": 6.14,
+          "age": 2,
+          "activity": 20,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 0.8,
+          "priceMomentumPts": 5.35,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 2057.14,
+          "activitySuccessRatio": 1
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "26MmFDpvvRdbKuaKGkxn8YfSe1Kdspnv5TBsEbaKpump",
+      "poolAddress": "75AeLwKUEgApb9pSd5gkVwSora2ttWw1WRcsRx9nwgMK",
+      "name": "COON",
+      "symbol": "COON",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:35:20Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000002235910674572388,
+      "fdvUsd": 3358.517704,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1631.8136020916,
+      "volumeUsd": {
+        "h1": 14.4968514519,
+        "h6": 14.4968514519,
+        "h24": 14.4968514519
+      },
+      "priceChangePct": {
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "txns24h": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 654.55,
+        "activitySampleSize": 4,
+        "activityErrorCount": 0,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/75AeLwKUEgApb9pSd5gkVwSora2ttWw1WRcsRx9nwgMK",
+        "solscan": "https://solscan.io/token/26MmFDpvvRdbKuaKGkxn8YfSe1Kdspnv5TBsEbaKpump"
+      },
+      "score": {
+        "total": 54.74,
+        "verdict": "WATCH",
+        "components": {
+          "liquidity": 13.39,
+          "momentum": 4.09,
+          "age": 2,
+          "activity": 19.26,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 0.09,
+          "priceMomentumPts": 4,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 654.55,
+          "activitySuccessRatio": 1
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "BsPJFf3cWC5kLv981XgrDq3KCSg9u7HQ84zXtfqapump",
+      "poolAddress": "ACLQJdaUjmqVFDiAQfVFdR7SLZdkLe24st3aEWMGKzXM",
+      "name": "INU",
+      "symbol": "INU",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": true,
+      "createdAt": "2026-12-09T06:34:15Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.0000020284941369566717,
+      "fdvUsd": 2028.494137,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1607.8583,
+      "volumeUsd": {
+        "h1": 2.2723195929,
+        "h6": 2.2723195929,
+        "h24": 2.2723195929
+      },
+      "priceChangePct": {
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "txns24h": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "coingecko": {
+        "listed": false,
+        "coinId": null
+      },
+      "onchain": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "decimals": 6,
+        "txPerHour": 30.51,
+        "activitySampleSize": 2,
+        "activityErrorCount": 0,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/ACLQJdaUjmqVFDiAQfVFdR7SLZdkLe24st3aEWMGKzXM",
+        "solscan": "https://solscan.io/token/BsPJFf3cWC5kLv981XgrDq3KCSg9u7HQ84zXtfqapump"
+      },
+      "score": {
+        "total": 49.31,
+        "verdict": "SPECULATIVE",
+        "components": {
+          "liquidity": 13.36,
+          "momentum": 4.01,
+          "age": 2,
+          "activity": 13.94,
+          "safety": 16
+        },
+        "detail": {
+          "turnoverPts": 0.01,
+          "priceMomentumPts": 4,
+          "sellPressureApplied": false,
+          "authorityPts": 12,
+          "concentrationPts": 4,
+          "txPerHour": 30.51,
+          "activitySuccessRatio": 1
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "NO_CG_LISTING",
+            "severity": "low",
+            "message": "Mint does not resolve to a CoinGecko-listed coin (yet)."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "3dcvncdgN4dJm9LQodpy4RuXyZDPE2TDP7jc1kuipump",
+      "poolAddress": "2FLaZacsArp5V2B6tYnzT4nhN7B1izoHmyyAx9g3rA8H",
+      "name": "GGGGGG",
+      "symbol": "GGGGGG",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:57Z",
+      "ageHours": 0.1,
+      "priceUsd": 8.438189103549605e-7,
+      "fdvUsd": 1716.9128314,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 980.1219,
+      "volumeUsd": {
+        "h1": 3729.5929707206,
+        "h6": 3729.5929707206,
+        "h24": 3729.5929707206
+      },
+      "priceChangePct": {
+        "h1": -62.783,
+        "h6": -62.783,
+        "h24": -62.783
+      },
+      "txns24h": {
+        "buys": 44,
+        "sells": 37,
+        "buyers": 9,
+        "sellers": 7,
+        "unique_traders": 10
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/2FLaZacsArp5V2B6tYnzT4nhN7B1izoHmyyAx9g3rA8H",
+        "solscan": "https://solscan.io/token/3dcvncdgN4dJm9LQodpy4RuXyZDPE2TDP7jc1kuipump"
+      },
+      "score": {
+        "total": 28.46,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 12.46,
+          "momentum": 10,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 10,
+          "priceMomentumPts": 0,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "FwyUeJndxHf4dBoP8g1ZqQHgajZkouRGTud7DoQJpump",
+      "poolAddress": "BXYFPrPvXZZQZzZc1QuXgpMZsiGiVVQGbZDGTGQbkUgd",
+      "name": "SAVPIR",
+      "symbol": "SAVPIR",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:28Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.0000012309957187415732,
+      "fdvUsd": 2461.991438,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 964.479,
+      "volumeUsd": {
+        "h1": 740.0813365219,
+        "h6": 740.0813365219,
+        "h24": 740.0813365219
+      },
+      "priceChangePct": {
+        "h1": -29.79,
+        "h6": -29.79,
+        "h24": -29.79
+      },
+      "txns24h": {
+        "buys": 16,
+        "sells": 17,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/BXYFPrPvXZZQZzZc1QuXgpMZsiGiVVQGbZDGTGQbkUgd",
+        "solscan": "https://solscan.io/token/FwyUeJndxHf4dBoP8g1ZqQHgajZkouRGTud7DoQJpump"
+      },
+      "score": {
+        "total": 27.72,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 12.43,
+          "momentum": 9.29,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 7.67,
+          "priceMomentumPts": 1.62,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "8TyY9dYqx4SWt7gNczWjSAhQ3PtqgLUcZii9KfEdpump",
+      "poolAddress": "DwAq9PWY62WEDCogSZ4gH2pqE21vEY1ndyKJXefeGuy2",
+      "name": "sol",
+      "symbol": "sol",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:39Z",
+      "ageHours": 0.1,
+      "priceUsd": 7.542357730161479e-7,
+      "fdvUsd": 1516.153847,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 587.6688,
+      "volumeUsd": {
+        "h1": 739.4994207687,
+        "h6": 739.4994207687,
+        "h24": 739.4994207687
+      },
+      "priceChangePct": {
+        "h1": -55.947,
+        "h6": -55.947,
+        "h24": -55.947
+      },
+      "txns24h": {
+        "buys": 135,
+        "sells": 30,
+        "buyers": 8,
+        "sellers": 8,
+        "unique_traders": 8
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/DwAq9PWY62WEDCogSZ4gH2pqE21vEY1ndyKJXefeGuy2",
+        "solscan": "https://solscan.io/token/8TyY9dYqx4SWt7gNczWjSAhQ3PtqgLUcZii9KfEdpump"
+      },
+      "score": {
+        "total": 27.54,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 11.54,
+          "momentum": 10,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 10,
+          "priceMomentumPts": 0,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "4vAdam8aTsDRJoVwB6wMKwa8y7hQWQ37GuUbrcPUpump",
+      "poolAddress": "7p94cpcvY7z8aE8siNAnnPNNmDSFRp9vbk2KiiqL9wJq",
+      "name": "FOMOCAT",
+      "symbol": "FOMOCAT",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:25Z",
+      "ageHours": 0.1,
+      "priceUsd": 6.906397132940066e-7,
+      "fdvUsd": 1381.2794266,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 568.2121,
+      "volumeUsd": {
+        "h1": 499.1604627028,
+        "h6": 499.1604627028,
+        "h24": 499.1604627028
+      },
+      "priceChangePct": {
+        "h1": -58.698,
+        "h6": -58.698,
+        "h24": -58.698
+      },
+      "txns24h": {
+        "buys": 28,
+        "sells": 26,
+        "buyers": 9,
+        "sellers": 9,
+        "unique_traders": 9
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/7p94cpcvY7z8aE8siNAnnPNNmDSFRp9vbk2KiiqL9wJq",
+        "solscan": "https://solscan.io/token/4vAdam8aTsDRJoVwB6wMKwa8y7hQWQ37GuUbrcPUpump"
+      },
+      "score": {
+        "total": 26.26,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 11.48,
+          "momentum": 8.78,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 8.78,
+          "priceMomentumPts": 0,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "D992oBB26LFx9r8V9prCxzeM9fbKD8oZWuHeLDHvpump",
+      "poolAddress": "8WgyoFWyRbxFhedc3kng6AD5bTnr4hBoACVceC3pSAqX",
+      "name": "CHAROC",
+      "symbol": "CHAROC",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:35:22Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000001954659586381396,
+      "fdvUsd": 3909.3191727628,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1542.53624783482,
+      "volumeUsd": {
+        "h1": 67.3434407613,
+        "h6": 67.3434407613,
+        "h24": 67.3434407613
+      },
+      "priceChangePct": {
+        "h1": 10.486,
+        "h6": 10.486,
+        "h24": 10.486
+      },
+      "txns24h": {
+        "buys": 1,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/8WgyoFWyRbxFhedc3kng6AD5bTnr4hBoACVceC3pSAqX",
+        "solscan": "https://solscan.io/token/D992oBB26LFx9r8V9prCxzeM9fbKD8oZWuHeLDHvpump"
+      },
+      "score": {
+        "total": 24.35,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 13.28,
+          "momentum": 5.07,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0.44,
+          "priceMomentumPts": 4.63,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "BvB8mRZfLVVNfnS5reYk2rcqg7Aju5xqym4rGq4gpump",
+      "poolAddress": "CALJJhDFZqX2mekXYMPZTHEBEMrHbjkbnkeGGoP3PouN",
+      "name": "SXSN",
+      "symbol": "SXSN",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:44Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.0000018991425829679808,
+      "fdvUsd": 3798.285166,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1501.4775,
+      "volumeUsd": {
+        "h1": 25.3299141096,
+        "h6": 25.3299141096,
+        "h24": 25.3299141096
+      },
+      "priceChangePct": {
+        "h1": 13.364,
+        "h6": 13.364,
+        "h24": 13.364
+      },
+      "txns24h": {
+        "buys": 9,
+        "sells": 6,
+        "buyers": 3,
+        "sellers": 2,
+        "unique_traders": 3
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/CALJJhDFZqX2mekXYMPZTHEBEMrHbjkbnkeGGoP3PouN",
+        "solscan": "https://solscan.io/token/BvB8mRZfLVVNfnS5reYk2rcqg7Aju5xqym4rGq4gpump"
+      },
+      "score": {
+        "total": 24.21,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 13.24,
+          "momentum": 4.97,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0.17,
+          "priceMomentumPts": 4.8,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "7XRUxrYX7UF9rYTRkiLo6KE2AaM3QEzFeuCxqtTqpump",
+      "poolAddress": "2jteSbhrAb27dbvwveLzXrvb8EFhytW3sWr2RgFn8dvU",
+      "name": "DOGE",
+      "symbol": "DOGE",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:35:19Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000001947061313902654,
+      "fdvUsd": 3894.122628,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 991.2656,
+      "volumeUsd": {
+        "h1": 76.9772504104,
+        "h6": 76.9772504104,
+        "h24": 76.9772504104
+      },
+      "priceChangePct": {
+        "h1": 15.284,
+        "h6": 15.284,
+        "h24": 15.284
+      },
+      "txns24h": {
+        "buys": 8,
+        "sells": 7,
+        "buyers": 5,
+        "sellers": 3,
+        "unique_traders": 5
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/2jteSbhrAb27dbvwveLzXrvb8EFhytW3sWr2RgFn8dvU",
+        "solscan": "https://solscan.io/token/7XRUxrYX7UF9rYTRkiLo6KE2AaM3QEzFeuCxqtTqpump"
+      },
+      "score": {
+        "total": 24.17,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 12.48,
+          "momentum": 5.69,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0.78,
+          "priceMomentumPts": 4.92,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "Cn6dyTn6Qw61JKqPkabD6eHAnbn1nvdHi7h3CoS7pump",
+      "poolAddress": "HUq7DX3qYkE1AEUzFJ3XDji6wEhV24Pmp3o5CPzVDoZV",
+      "name": "GIGACAT",
+      "symbol": "GIGACAT",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:26Z",
+      "ageHours": 0.1,
+      "priceUsd": 9.536949254044775e-8,
+      "fdvUsd": 190.73898508,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 85.4192,
+      "volumeUsd": {
+        "h1": 711.0559344343,
+        "h6": 711.0559344343,
+        "h24": 711.0559344343
+      },
+      "priceChangePct": {
+        "h1": -94.339,
+        "h6": -94.339,
+        "h24": -94.339
+      },
+      "txns24h": {
+        "buys": 117,
+        "sells": 51,
+        "buyers": 13,
+        "sellers": 12,
+        "unique_traders": 13
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/HUq7DX3qYkE1AEUzFJ3XDji6wEhV24Pmp3o5CPzVDoZV",
+        "solscan": "https://solscan.io/token/Cn6dyTn6Qw61JKqPkabD6eHAnbn1nvdHi7h3CoS7pump"
+      },
+      "score": {
+        "total": 24.05,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 8.05,
+          "momentum": 10,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 10,
+          "priceMomentumPts": 0,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "AXLjwXZDksfVvKX3xoTRcJ3g71MmV3ya9oep7Qqypump",
+      "poolAddress": "7HDCvZTdSMzruV7jQEzURXPkSfGU1VH2hviNAW2svhA",
+      "name": "34%",
+      "symbol": "34%",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:09Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000001923950445158153,
+      "fdvUsd": 3412.187582,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1582.8085,
+      "volumeUsd": {
+        "h1": 43.4719584068,
+        "h6": 43.4719584068,
+        "h24": 43.4719584068
+      },
+      "priceChangePct": {
+        "h1": 2.156,
+        "h6": 2.156,
+        "h24": 2.156
+      },
+      "txns24h": {
+        "buys": 21,
+        "sells": 18,
+        "buyers": 4,
+        "sellers": 2,
+        "unique_traders": 4
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/7HDCvZTdSMzruV7jQEzURXPkSfGU1VH2hviNAW2svhA",
+        "solscan": "https://solscan.io/token/AXLjwXZDksfVvKX3xoTRcJ3g71MmV3ya9oep7Qqypump"
+      },
+      "score": {
+        "total": 23.73,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 13.33,
+          "momentum": 4.4,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0.27,
+          "priceMomentumPts": 4.13,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "EG9Ab6wBN3jK4rr3Rm7UpwS7NBHWfFSeyTs8DaNWpump",
+      "poolAddress": "FYubAM9vShmfqFLnCLe67juofQV7Axzc2a5yG7f2yy6n",
+      "name": "PORKI",
+      "symbol": "PORKI",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:35:35Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.0000032047254183929522,
+      "fdvUsd": 0,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1519.20579591622,
+      "volumeUsd": {
+        "h1": 5.8019678344,
+        "h6": 5.8019678344,
+        "h24": 5.8019678344
+      },
+      "priceChangePct": {
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "txns24h": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/FYubAM9vShmfqFLnCLe67juofQV7Axzc2a5yG7f2yy6n",
+        "solscan": "https://solscan.io/token/EG9Ab6wBN3jK4rr3Rm7UpwS7NBHWfFSeyTs8DaNWpump"
+      },
+      "score": {
+        "total": 23.3,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 13.26,
+          "momentum": 4.04,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0.04,
+          "priceMomentumPts": 4,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "4e6sDqi5epMTuZRcAxrqxkgXBJLHQszijaqQspCgpump",
+      "poolAddress": "8CZGFXZGZ1iuTcKLUChpr45b9AEYNiGhVV7iwRTGM96W",
+      "name": "Starknet",
+      "symbol": "Starknet",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:35:06Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.0000016988748018874634,
+      "fdvUsd": 1696.340496,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1345.2251,
+      "volumeUsd": {
+        "h1": 17.1312313062,
+        "h6": 17.1312313062,
+        "h24": 17.1312313062
+      },
+      "priceChangePct": {
+        "h1": 1.639,
+        "h6": 1.639,
+        "h24": 1.639
+      },
+      "txns24h": {
+        "buys": 11,
+        "sells": 0,
+        "buyers": 5,
+        "sellers": 0,
+        "unique_traders": 5
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/8CZGFXZGZ1iuTcKLUChpr45b9AEYNiGhVV7iwRTGM96W",
+        "solscan": "https://solscan.io/token/4e6sDqi5epMTuZRcAxrqxkgXBJLHQszijaqQspCgpump"
+      },
+      "score": {
+        "total": 23.27,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 13.04,
+          "momentum": 4.23,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0.13,
+          "priceMomentumPts": 4.1,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "Ekz9jafY2dFgRUsk67tYSQ8wku8oktMxTYd9oiVwsboU",
+      "poolAddress": "Dx3r4aR6wXkWkkWX64S15xgTVpsP1WBtKmeTTt3Ev6t",
+      "name": "LOTTERY",
+      "symbol": "LOTTERY",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:19Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.0000016758386153981103,
+      "fdvUsd": 1675.838615,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1329.10760587224,
+      "volumeUsd": {
+        "h1": 8.6849907077,
+        "h6": 8.6849907077,
+        "h24": 8.6849907077
+      },
+      "priceChangePct": {
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "txns24h": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/Dx3r4aR6wXkWkkWX64S15xgTVpsP1WBtKmeTTt3Ev6t",
+        "solscan": "https://solscan.io/token/Ekz9jafY2dFgRUsk67tYSQ8wku8oktMxTYd9oiVwsboU"
+      },
+      "score": {
+        "total": 23.08,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 13.01,
+          "momentum": 4.07,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0.07,
+          "priceMomentumPts": 4,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "7r9BwHy43XyoWQ98yqQcdA4FLqKkqKF1L2VjEZrWpump",
+      "poolAddress": "C4d3YBAc4HQAYG7ue3MVm4p2nTz6x6CmrhayMMbAxdmv",
+      "name": "Starknet",
+      "symbol": "Starknet",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:33Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.0000016696812568876887,
+      "fdvUsd": 1669.681257,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1323.1019,
+      "volumeUsd": {
+        "h1": 1.3967814785,
+        "h6": 1.3967814785,
+        "h24": 1.3967814785
+      },
+      "priceChangePct": {
+        "h1": 0.152,
+        "h6": 0.152,
+        "h24": 0.152
+      },
+      "txns24h": {
+        "buys": 6,
+        "sells": 0,
+        "buyers": 6,
+        "sellers": 0,
+        "unique_traders": 6
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/C4d3YBAc4HQAYG7ue3MVm4p2nTz6x6CmrhayMMbAxdmv",
+        "solscan": "https://solscan.io/token/7r9BwHy43XyoWQ98yqQcdA4FLqKkqKF1L2VjEZrWpump"
+      },
+      "score": {
+        "total": 23.03,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 13.01,
+          "momentum": 4.02,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0.01,
+          "priceMomentumPts": 4.01,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "8SMofCdPTP3Y6zfwvnAXJA4xVt95nQqPUuV8kg4qpump",
+      "poolAddress": "B8FHowBaNS1TaQnQmNLMkxtiQb19cvu7V6TtJEos5rMK",
+      "name": "MOEw",
+      "symbol": "MOEw",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:35:13Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.0000016669766194226657,
+      "fdvUsd": 1666.976619,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 1322.07888063114,
+      "volumeUsd": {
+        "h1": 0.2307631373,
+        "h6": 0.2307631373,
+        "h24": 0.2307631373
+      },
+      "priceChangePct": {
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "txns24h": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/B8FHowBaNS1TaQnQmNLMkxtiQb19cvu7V6TtJEos5rMK",
+        "solscan": "https://solscan.io/token/8SMofCdPTP3Y6zfwvnAXJA4xVt95nQqPUuV8kg4qpump"
+      },
+      "score": {
+        "total": 23.01,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 13.01,
+          "momentum": 4,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0,
+          "priceMomentumPts": 4,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "Gh7693uY4NPQPmYR4JNB5RKyD3SfEWrkCsaKdCwemghD",
+      "poolAddress": "8v4GRdrUs4xRizNCRHAZ3D6XkrbFnPgqGGyvrJFf2XCv",
+      "name": "®️",
+      "symbol": "®️",
+      "imageUrl": null,
+      "dexId": "meteora-damm-v2",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:34:39Z",
+      "ageHours": 0.1,
+      "priceUsd": 5.274559812925191e-8,
+      "fdvUsd": 6236.475841,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 0.0358,
+      "volumeUsd": {
+        "h1": 0.204162505,
+        "h6": 0.204162505,
+        "h24": 0.204162505
+      },
+      "priceChangePct": {
+        "h1": 264.626,
+        "h6": 264.626,
+        "h24": 264.626
+      },
+      "txns24h": {
+        "buys": 12,
+        "sells": 4,
+        "buyers": 9,
+        "sellers": 4,
+        "unique_traders": 12
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/8v4GRdrUs4xRizNCRHAZ3D6XkrbFnPgqGGyvrJFf2XCv",
+        "solscan": "https://solscan.io/token/Gh7693uY4NPQPmYR4JNB5RKyD3SfEWrkCsaKdCwemghD"
+      },
+      "score": {
+        "total": 22.71,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 0,
+          "momentum": 16.71,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 10,
+          "priceMomentumPts": 6.71,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "GxvJ9qDfNTFwA3iuSrRqdqg99qVkMVS3mfzxrDXkpump",
+      "poolAddress": "DpVVj687Ry1g4mxHvqDtBvEAWGeGDUnPn8heMbBn1CDC",
+      "name": "CHAROC",
+      "symbol": "CHAROC",
+      "imageUrl": null,
+      "dexId": "pump-fun",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:35:12Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.000001289832014074118,
+      "fdvUsd": 1979.9219184,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 969.4788,
+      "volumeUsd": {
+        "h1": 24.6006065826,
+        "h6": 24.6006065826,
+        "h24": 24.6006065826
+      },
+      "priceChangePct": {
+        "h1": -40.69,
+        "h6": -40.69,
+        "h24": -40.69
+      },
+      "txns24h": {
+        "buys": 8,
+        "sells": 8,
+        "buyers": 3,
+        "sellers": 1,
+        "unique_traders": 3
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/DpVVj687Ry1g4mxHvqDtBvEAWGeGDUnPn8heMbBn1CDC",
+        "solscan": "https://solscan.io/token/GxvJ9qDfNTFwA3iuSrRqdqg99qVkMVS3mfzxrDXkpump"
+      },
+      "score": {
+        "total": 19.44,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 12.44,
+          "momentum": 1,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0.25,
+          "priceMomentumPts": 0.74,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    },
+    {
+      "mintAddress": "9TCDQikpAu88wgZQ1Td5Ua8nWUK8pigW8uvEtJRuKZDZ",
+      "poolAddress": "Ep6Vst7D31L4M23SDtLcAMstRFvD1xWgUcLPRb4B41Sc",
+      "name": "VICE",
+      "symbol": "VICE",
+      "imageUrl": null,
+      "dexId": "meteora-damm-v2",
+      "verifiedOnChain": false,
+      "createdAt": "2026-12-09T06:35:40Z",
+      "ageHours": 0.1,
+      "priceUsd": 0.00032335102356901744,
+      "fdvUsd": 297327.4391,
+      "marketCapUsd": 0,
+      "marketCapRank": null,
+      "reserveUsd": 0,
+      "volumeUsd": {
+        "h1": 0.002974286197,
+        "h6": 0.002974286197,
+        "h24": 0.002974286197
+      },
+      "priceChangePct": {
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "txns24h": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "coingecko": {
+        "listed": null,
+        "coinId": null
+      },
+      "onchain": {
+        "txPerHour": null,
+        "activitySampleSize": null,
+        "activityErrorCount": null,
+        "top10SharePct": null
+      },
+      "links": {
+        "coingecko": null,
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/Ep6Vst7D31L4M23SDtLcAMstRFvD1xWgUcLPRb4B41Sc",
+        "solscan": "https://solscan.io/token/9TCDQikpAu88wgZQ1Td5Ua8nWUK8pigW8uvEtJRuKZDZ"
+      },
+      "score": {
+        "total": 10,
+        "verdict": "AVOID",
+        "components": {
+          "liquidity": 0,
+          "momentum": 4,
+          "age": 2,
+          "activity": 0,
+          "safety": 4
+        },
+        "detail": {
+          "turnoverPts": 0,
+          "priceMomentumPts": 4,
+          "sellPressureApplied": false,
+          "authorityPts": 0,
+          "concentrationPts": 4,
+          "txPerHour": null,
+          "activitySuccessRatio": null
+        },
+        "capsApplied": [],
+        "flags": [
+          {
+            "code": "THIN_LIQUIDITY",
+            "severity": "high",
+            "message": "Pool reserve is under $5,000 — exits will move the price heavily."
+          },
+          {
+            "code": "POOL_TOO_NEW",
+            "severity": "medium",
+            "message": "Pool is younger than 30 minutes."
+          },
+          {
+            "code": "ACTIVITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "On-chain activity sample unavailable — activity component scored 0."
+          },
+          {
+            "code": "AUTHORITY_UNVERIFIED",
+            "severity": "medium",
+            "message": "Mint account could not be read — authority points scored 0."
+          },
+          {
+            "code": "HOLDER_DATA_UNAVAILABLE",
+            "severity": "low",
+            "message": "Holder concentration could not be read (public RPC limit) — neutral score used."
+          }
+        ]
+      }
+    }
+  ]
+}

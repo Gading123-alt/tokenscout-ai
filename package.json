@@ -1,0 +1,1 @@
+{"description":"Autonomous agent that scans new Solana tokens via the CoinGecko API, verifies them on-chain, scores them deterministically, and reports to a web dashboard.","engines":{"node":">=18"},"name":"tokenscout-ai","private":true,"scripts":{"scan":"node src/agent.js","serve":"node src/server.js","test":"node --test test/score.test.js"},"type":"module","version":"1.0.0"}

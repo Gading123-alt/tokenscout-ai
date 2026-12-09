@@ -1,0 +1,12 @@
+# Secrets / local environment — never commit
+.env
+.env.*
+*.key
+*.pem
+
+# Runtime cache (regenerable API response cache)
+data/cache/
+
+# OS / editor noise
+.DS_Store
+*.log

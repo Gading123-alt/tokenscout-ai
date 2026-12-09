@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TokenScout AI — New Solana Token Scanner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">TS</div>
+    <div>
+      <h1>TokenScout AI</h1>
+      <p class="tagline">Autonomous scanner for new Solana tokens · CoinGecko API × on-chain verification</p>
+    </div>
+  </div>
+  <div class="scan-meta" id="scanMeta">Loading latest scan…</div>
+</header>
+
+<section class="stats" id="stats"></section>
+
+<main class="layout">
+  <section class="table-wrap">
+    <table id="tokenTable">
+      <thead>
+        <tr>
+          <th>#</th><th>Token</th><th>Score</th><th>Verdict</th><th>Price</th>
+          <th>Reserve</th><th>Vol 24h</th><th>Δ 24h</th><th>Age</th><th>Tx/h</th><th>Flags</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p class="hint">Click a row for the full score breakdown and on-chain evidence.</p>
+  </section>
+
+  <aside class="detail" id="detail">
+    <p class="detail-empty">Select a token to see why it scored the way it did.</p>
+  </aside>
+</main>
+
+<footer>
+  <p>Scores are produced by a deterministic formula (documented in the repo) from CoinGecko API market data and live Solana RPC reads. Screening tool only — not financial advice.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
